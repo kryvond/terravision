@@ -1,0 +1,74 @@
+[
+ {
+  "true": "PermanentCrop",
+  "predicted": "Highway",
+  "tiles": 18,
+  "frac_of_true": 0.048
+ },
+ {
+  "true": "Highway",
+  "predicted": "Industrial",
+  "tiles": 17,
+  "frac_of_true": 0.04533333333333334
+ },
+ {
+  "true": "Highway",
+  "predicted": "Residential",
+  "tiles": 16,
+  "frac_of_true": 0.042666666666666665
+ },
+ {
+  "true": "AnnualCrop",
+  "predicted": "PermanentCrop",
+  "tiles": 15,
+  "frac_of_true": 0.03333333333333333
+ },
+ {
+  "true": "AnnualCrop",
+  "predicted": "Highway",
+  "tiles": 15,
+  "frac_of_true": 0.03333333333333333
+ },
+ {
+  "true": "Highway",
+  "predicted": "River",
+  "tiles": 14,
+  "frac_of_true": 0.037333333333333336
+ },
+ {
+  "true": "Residential",
+  "predicted": "Industrial",
+  "tiles": 12,
+  "frac_of_true": 0.02666666666666667
+ },
+ {
+  "true": "Highway",
+  "predicted": "PermanentCrop",
+  "tiles": 12,
+  "frac_of_true": 0.032
+ },
+ {
+  "true": "PermanentCrop",
+  "predicted": "HerbaceousVegetation",
+  "tiles": 11,
+  "frac_of_true": 0.029333333333333333
+ },
+ {
+  "true": "Highway",
+  "predicted": "Pasture",
+  "tiles": 10,
+  "frac_of_true": 0.02666666666666667
+ },
+ {
+  "true": "River",
+  "predicted": "Highway",
+  "tiles": 9,
+  "frac_of_true": 0.024
+ },
+ {
+  "true": "Industrial",
+  "predicted": "Highway",
+  "tiles": 9,
+  "frac_of_true": 0.024
+ }
+]

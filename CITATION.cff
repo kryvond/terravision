@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "TerraVision: multispectral land-cover classification prototype benchmark (Kryvond Space)"
+authors:
+  - name: "Kryvond Space"
+license: MIT
+references:
+  - type: article
+    title: "EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification"
+    authors:
+      - family-names: Helber
+        given-names: Patrick
+      - family-names: Bischke
+        given-names: Benjamin
+      - family-names: Dengel
+        given-names: Andreas
+      - family-names: Borth
+        given-names: Damian
+    journal: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing"
+    year: 2019
+    doi: 10.1109/JSTARS.2019.2918242

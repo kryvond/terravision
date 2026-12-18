@@ -1,0 +1,29 @@
+md5 verified: 091174add3c8e680a49244acf185b9f0
+Dataset root: ../data/EuroSAT_MS
+source=EuroSAT-MS tiles=27000 classes=['AnnualCrop', 'Forest', 'HerbaceousVegetation', 'Highway', 'Industrial', 'Pasture', 'PermanentCrop', 'Residential', 'River', 'SeaLake']
+split train=18900 val=4050 test=4050
+  features 2000/27000 (9s)
+  features 4000/27000 (20s)
+  features 6000/27000 (30s)
+  features 8000/27000 (41s)
+  features 10000/27000 (51s)
+  features 12000/27000 (61s)
+  features 14000/27000 (71s)
+  features 16000/27000 (82s)
+  features 18000/27000 (92s)
+  features 20000/27000 (102s)
+  features 22000/27000 (113s)
+  features 24000/27000 (122s)
+  features 26000/27000 (133s)
+iter 25: train_acc=0.9870 val_acc=0.9232 val_logloss=0.2584
+iter 50: train_acc=0.9941 val_acc=0.9353 val_logloss=0.1926
+iter 75: train_acc=0.9943 val_acc=0.9380 val_logloss=0.1944
+iter 100: train_acc=0.9944 val_acc=0.9375 val_logloss=0.1951
+iter 125: train_acc=0.9943 val_acc=0.9375 val_logloss=0.1953
+iter 150: train_acc=0.9943 val_acc=0.9373 val_logloss=0.1955
+iter 175: train_acc=0.9943 val_acc=0.9373 val_logloss=0.1968
+iter 200: train_acc=0.9943 val_acc=0.9368 val_logloss=0.1974
+Early stopping.
+Best checkpoint: {'val_logloss': 0.19258136446259158, 'val_acc': 0.9353086419753086, 'iter': 50}
+TEST accuracy=0.9383 macro-F1=0.9349
+Done. Model + results + simulation written to .

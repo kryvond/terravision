@@ -1,0 +1,34 @@
+{
+ "block_size_m": 50000,
+ "georeferenced_tiles": 27000,
+ "total_tiles": 27000,
+ "split_tiles": {
+  "train": 18813,
+  "validation": 4261,
+  "test": 3926
+ },
+ "blocks": {
+  "train": 627,
+  "validation": 119,
+  "test": 129
+ },
+ "block_overlap": {
+  "train_test": 0
+ },
+ "test_class_support": {
+  "AnnualCrop": 554,
+  "Forest": 510,
+  "HerbaceousVegetation": 399,
+  "Highway": 416,
+  "Industrial": 371,
+  "Pasture": 138,
+  "PermanentCrop": 198,
+  "Residential": 497,
+  "River": 181,
+  "SeaLake": 662
+ },
+ "test_accuracy": 0.8925114620478859,
+ "macro_f1": 0.8709857531031521,
+ "random_split_test_accuracy": 0.9382716049382716,
+ "interpretation": "Geographic block split holds out whole 50 km UTM blocks, so neighbouring tiles cannot leak between train and test. This is the more defensible estimate for new areas; the random-split figure is a prototype benchmark, not production accuracy."
+}

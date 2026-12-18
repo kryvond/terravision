@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.zip
+results/test_predictions.npz
+results/splits.json
+.pytest_cache/

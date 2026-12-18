@@ -1,0 +1,15 @@
+{
+ "method": "temperature scaling fitted on validation split only",
+ "temperature": 1.0499999999999998,
+ "test_before": {
+  "ece": 0.01713819407027626,
+  "brier": 0.09260200704763136,
+  "logloss": 0.18370352401736395
+ },
+ "test_after": {
+  "ece": 0.012272147428366216,
+  "brier": 0.09213877755518303,
+  "logloss": 0.18291391549514824
+ },
+ "note": "Accuracy unchanged by temperature scaling; confidence only."
+}
